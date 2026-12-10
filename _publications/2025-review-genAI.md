@@ -8,7 +8,7 @@ date: 2025-07-12
 venue: "Postdigital Science and Education"
 paperurl: "https://link.springer.com/article/10.1007/s42438-025-00580-x"
 paperurl_label: "Publisher page"
-citation: "Stürmer, Milan. 2025. &quot;Review of Mark Carrigan (2025). Generative AI for Academics.&quot; <i>Postdigital Science and Education</i> 7 (4): 1539–1543. https://doi.org/10.1007/s42438-025-00580-x."
+citation: "Stürmer, Milan. 2025. &quot;Review of Mark Carrigan (2025). Generative AI for Academics.&quot; <i>Postdigital Science and Education</i> 7 (4): 1539–1543. <a href=\"https://doi.org/10.1007/s42438-025-00580-x\">https://doi.org/10.1007/s42438-025-00580-x</a>."
 ---
 
   

@@ -13,7 +13,7 @@ date: 2025-01-01
 venue: "Whitehead at Harvard, 1925-1927"
 paperurl: "https://doi.org/10.1515/9781399550123-012"
 paperurl_label: "Chapter DOI"
-citation: "Stürmer, Milan, and Daniel Bella. 2025. &quot;Whitehead's Ethics: Fill in the Blanks.&quot; In <i>Whitehead at Harvard, 1925-1927</i>, edited by Joseph Petek and Brian G. Henning, 153–173. Edinburgh University Press. https://doi.org/10.1515/9781399550123-012."
+citation: "Stürmer, Milan, and Daniel Bella. 2025. &quot;Whitehead's Ethics: Fill in the Blanks.&quot; In <i>Whitehead at Harvard, 1925-1927</i>, edited by Joseph Petek and Brian G. Henning, 153–173. Edinburgh University Press. <a href=\"https://doi.org/10.1515/9781399550123-012\">https://doi.org/10.1515/9781399550123-012</a>."
 ---
 
 
