@@ -8,6 +8,17 @@ date: 2023-01-01
 venue: "Process Studies"
 paperurl: "https://scholarlypublishingcollective.org/ps/article/52/2/179/383039/Whitehead-s-Ethics-Fill-in-the-Blanks"
 paperurl_label: "Publisher page"
+scholar:
+  authors:
+    - "Bella, Daniel"
+    - "Stürmer, Milan"
+  volume: "52"
+  issue: "2"
+  firstpage: "179"
+  lastpage: "200"
+  issn: "2154-3682"
+  language: "en"
+  doi: "10.5406/21543682.52.2.03"
 citation: "Bella, Daniel, and Milan Stürmer. 2023. &quot;Whitehead's Ethics: Fill in the Blanks.&quot; <i>Process Studies</i> 52 (2): 179–200. <a href=\"https://doi.org/10.5406/21543682.52.2.03\">https://doi.org/10.5406/21543682.52.2.03</a>."
 ---
 

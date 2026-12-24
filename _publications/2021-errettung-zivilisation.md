@@ -13,6 +13,16 @@ date: 2021-01-01
 venue: 'Kulturwissenschaftliche Zeitschrift'
 paperurl: 'https://mediarep.org/bitstreams/25bdcb42-b270-43fe-abe1-63982a01d459/download'
 paperurl_label: "Download PDF"
+scholar:
+  authors:
+    - "Stürmer, Milan"
+  volume: "6"
+  issue: "2"
+  firstpage: "39"
+  lastpage: "56"
+  issn: "2451-1765"
+  language: "de"
+  doi: "10.2478/kwg-2021-0030" # Original publication. The repository DOI is linked below.
 citation: 'Stürmer, Milan. 2021. &quot;Die Errettung der Zivilisation: Über das Versprechen der Onto-Epistemologie des Neuen Animismus.&quot; <i>Kulturwissenschaftliche Zeitschrift</i> 6 (2): 39–56. <a href="https://doi.org/10.2478/kwg-2021-0030">https://doi.org/10.2478/kwg-2021-0030</a>.'
 ---
 

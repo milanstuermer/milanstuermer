@@ -8,6 +8,17 @@ date: 2023-01-10
 venue: 'Theory, Culture & Society'
 paperurl: 'https://journals.sagepub.com/doi/epdf/10.1177/02632764221092300'
 paperurl_label: "Read online"
+scholar:
+  authors:
+    - "Stürmer, Milan"
+    - "Bella, Daniel"
+  volume: "40"
+  issue: "3"
+  firstpage: "3"
+  lastpage: "21"
+  issn: "1460-3616"
+  language: "en"
+  doi: "10.1177/02632764221092300"
 citation: 'Stürmer, Milan, and Daniel Bella. 2023. ‘Inheriting Cosmopolitics: Pericles, Whitehead, Stengers’. <i>Theory, Culture & Society</i> 40 (3): 3–21. <a href="https://doi.org/10.1177/02632764221092300">https://doi.org/10.1177/02632764221092300</a>.'
 ---
 

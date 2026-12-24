@@ -24,6 +24,8 @@ scholar:
   lastpage: "18"
   issn: "1619-1641"
   language: "en"
+  full_date: true
+  pdf_filename: "welcome-to-technofascism.pdf"
 citation: 'Hille, Laura, Felix Hüttemann, and Milan Stürmer. 2026. &quot;Welcome to Technofascism.&quot; <i>Navigationen: Zeitschrift für Medien- und Kulturwissenschaften</i> 26 (2): 7–18. <a href="https://doi.org/10.25819/ubsi/11107">https://doi.org/10.25819/ubsi/11107</a>.'
 ---
 

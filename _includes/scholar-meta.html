@@ -1,16 +1,30 @@
 {% if page.scholar %}
+{% assign scholar = page.scholar %}
 <meta name="citation_title" content="{{ page.title | strip_html | escape }}">
-{% for author in page.scholar.authors %}
+{% for author in scholar.authors %}
 <meta name="citation_author" content="{{ author | escape }}">
 {% endfor %}
-<meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
+{% assign date_format = "%Y" %}
+{% if scholar.full_date %}{% assign date_format = "%Y/%m/%d" %}{% endif %}
+<meta name="citation_publication_date" content="{{ page.date | date: date_format }}">
 <meta name="citation_journal_title" content="{{ page.venue | escape }}">
-<meta name="citation_volume" content="{{ page.scholar.volume | escape }}">
-<meta name="citation_issue" content="{{ page.scholar.issue | escape }}">
-<meta name="citation_firstpage" content="{{ page.scholar.firstpage | escape }}">
-<meta name="citation_lastpage" content="{{ page.scholar.lastpage | escape }}">
-<meta name="citation_issn" content="{{ page.scholar.issn | escape }}">
-<meta name="citation_language" content="{{ page.scholar.language | escape }}">
+{% assign fields = "volume,issue,firstpage,lastpage,issn,language,doi" | split: "," %}
+{% for field in fields %}
+{% assign value = scholar[field] | strip %}
+{% if value != "" %}
+<meta name="citation_{{ field }}" content="{{ value | escape }}">
+{% endif %}
+{% endfor %}
+{% unless scholar.has_abstract == false %}
 <meta name="citation_abstract_html_url" content="{{ page.url | absolute_url | escape }}">
-<meta name="citation_pdf_url" content="{{ page.paperurl | escape }}">
+{% endunless %}
+{% comment %}Only link an explicitly selected PDF in the same directory as this page.{% endcomment %}
+{% if scholar.pdf_filename %}
+{% assign directory = page.url | split: "/" | pop | join: "/" %}
+{% assign pdf_path = directory | append: "/" | append: scholar.pdf_filename %}
+{% assign pdf = site.static_files | where: "path", pdf_path | first %}
+{% if pdf.extname == ".pdf" and pdf.name == scholar.pdf_filename %}
+<meta name="citation_pdf_url" content="{{ pdf.path | absolute_url | escape }}">
+{% endif %}
+{% endif %}
 {% endif %}
